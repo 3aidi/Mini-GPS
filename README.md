@@ -174,3 +174,18 @@ It combines:
 - Interactive visualization
 
 The system clearly shows how traffic and obstacles affect route selection, making it an excellent educational tool for understanding pathfinding algorithms.
+
+
+---
+
+## 10. Requirements and how to run
+
+```bash
+pip install -r requirements.txt
+python TrafficMap.py
+```
+
+Only `pygame` is needed. Click two nodes to set the start and the goal, press
+Space to compute the A* route, click an edge to raise or lower its traffic
+weight, R to reset the selection, S to save a snapshot of the window and Esc to
+quit.
