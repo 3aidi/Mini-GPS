@@ -186,7 +186,7 @@ def astar(start, goal):
                 continue
             
             # Calculate tentative g-score: cost from start to neighbor through current
-            tentative_g = g_score[current_node] + weights[edge]
+            tentative_g = g_score[current_node] + weights.get(edge, int(euclid_distance(current_node, neighbor)))
             
             # If this path is better than any previous path to neighbor
             if tentative_g < g_score.get(neighbor, float('inf')):
